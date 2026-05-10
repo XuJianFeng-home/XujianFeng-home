@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Jianfeng Xu 👋
 
-<!--
-**XuJianFeng-home/XujianFeng-home** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student at **Shinshu University**, focusing on **Computer Vision** and **Multimodal AI**.
 
-Here are some ideas to get you started:
+I am interested in building intelligent systems that understand human behavior and support more natural human-computer interaction.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research Interests
+
+- Sign language recognition and dialogue systems
+- Skeleton-based emotion recognition
+- Human behavior understanding
+- Multimodal learning and lightweight AI models
+
+## 🧠 Currently Working On
+
+- **MMAC @ ACII 2026**: skeleton-based emotion recognition on the DIEM-A dataset
+- A lightweight sign-language interaction system combining computer vision and large language models
+
+## 🛠 Tech Stack
+
+- **Languages**: Python, C, C++，C#
+- **AI / CV**: PyTorch, OpenCV, MediaPipe
+- **Models**: ST-GCN, LSTM, Transformer
+- **Tools**: Git, Linux, VS Code
+
+## 📌 Featured Projects
+
+- **EmotionEMO** — skeleton-based emotion recognition for MMAC @ ACII 2026
+- **Sign Language Dialogue System** — real-time sign-language-driven interaction system
+- **Packaging Misprint Detection** — computer vision system for detecting printing defects on food packaging
+
+## 📫 Contact
+
+- Email: xujianfeng2001@gmail.com
