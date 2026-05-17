@@ -1,6 +1,6 @@
 # Hi, I'm Jianfeng Xu 👋
 
-Master's student at **Shinshu University**, focusing on **Computer Vision** and **Multimodal AI**.
+Master's student at **Shinshu University，Japan**, focusing on **Computer Vision** and **Multimodal AI**.
 
 I am interested in building intelligent systems that understand human behavior and support more natural human-computer interaction.
 
